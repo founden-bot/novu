@@ -1904,6 +1904,15 @@ export const MCP_SERVERS: McpServer[] = [
     oauth: { mode: McpConnectionAuthModeEnum.ProviderManaged },
   },
   {
+    id: 'peoplesearch',
+    name: 'PeopleSearch.im',
+    description: 'Find professionals by role, company and place, and find or verify their work emails.',
+    url: 'https://peoplesearch.im/api/mcp',
+    category: 'sales-and-marketing',
+    popular: false,
+    oauth: { mode: McpConnectionAuthModeEnum.Dcr },
+  },
+  {
     id: 'phoenix-by-hg-insights',
     name: 'Phoenix by HG Insights',
     description: 'Connect Phoenix by HG Insights to your agent via the managed runtime provider.',
